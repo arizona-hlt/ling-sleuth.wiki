@@ -1,5 +1,5 @@
 # Needed prior to summer camp:
-- Fix division on quiz score (float)
+- ~Fix division on quiz score (float)~
 - Documentation on what fields in csv need to match up with `quizzes.py` file
 - Figure out how to explain things better/comment code. :) Wht is the csv doing.  What NEEDS to be in CSV.
 - Fix rank upgrade
