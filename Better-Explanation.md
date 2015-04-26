@@ -1,6 +1,6 @@
 You click on the learn/modules page.  Choose a module by clicking on it - which takes you to the modules page.
 
-_In views.py, this loads the modules function_  This uses the quiz_dict with the module name, which references the quiz class and creates an instance of it.  Assuming the method is GET and not POST, the module page is rendered, with the specific module content and the quiz form._
+_In views.py, this loads the modules function.  This uses the quiz-dict with the module name, which references the quiz class and creates an instance of it.  Assuming the method is GET and not POST, the module page is rendered, with the specific module content and the quiz form._
 
 _Each quiz has its own class in the `quizzes.py` script.  These classes each contain a field specifying each question, plus a field for the submit button which validates the form (i.e. each field in the class) based on each field's validators.  Each field has two validators, one that requires that the field be filled (i.e. the question answered by the user), and one that checks for the correct answer._  
 
@@ -8,4 +8,6 @@ _This latter validator, CorrectAnswer, is a custom validator - it is a separate 
 
 _There is another separate 'special' class called 'Score'.  This class calls the database and stores several quiz-specific values that can be accessed during Validation._
 
-_Back in `views.py`, once the method has changed to POST, a check is performed to see if the quiz was "aced" or not.  (N.B - this validation can and should be placed in a separate `validate_quiz.py` script to keep `views.py` clean)._
+_Back in `views.py`, once the method has changed to POST, a check is performed to see if the quiz was "aced" or not.  (N.B - this validation can and should be placed in a separate `validate_quiz.py` script to keep `views.py` clean).  If the quiz was passed (either by acing it, or by passing the threshold), the user's XP is increased. If merited, they will also gain a level here.  If the quiz is not passed, no XP is given._
+
+_The `quiz-submission.html` page is then loaded, and sent the needed variable.  This will - if passed - show a congratulations screen, give their score (not yet done), and provide them a link to the next module's page (to be changed to a link back to the main modules page).  If not passed, it will tell them to try harder next time, list their score (not yet done), and show them the questions that they missed (not yet done), but it will not show the answers to those questions._
