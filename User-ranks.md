@@ -2,7 +2,7 @@
 
 Order | Rank | Description
 ------|------|----------
-1 | Gumshoe | _description here_
+1 | Gumshoe | Initial Rank
 2 | Assistant Detective | _description here_
 3 | Detective | _description here_
 4 | Personal Investigator | _description here_
