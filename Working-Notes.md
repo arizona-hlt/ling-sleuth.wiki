@@ -17,3 +17,4 @@
 # Not pressing - eventually
 - Change hex to int
 - Quiz generation automatically/Flask form from file (csv/tsv)
+- Move quiz question validation out of views.py
