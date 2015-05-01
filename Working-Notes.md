@@ -5,8 +5,8 @@
 - ~~Fix quiz submission for blank answer field.~~
 - ~~Fix rank upgrade~~
 - ~~XP auto applied after quiz submission - another check to determine if leveled/ranked up~~
-- past modules should be "greyed" out in the learn.html page.
-- Users tied to modules tied to completion
+- past modules should be "greyed" out in the learn.html page. - requires many-to-many db relationship
+- Users tied to modules tied to completion - requires many-to-many db relationship
 - ~~Display incorrect quiz questions on the results page~~
 - Admin interface: change user rank/permissions... (flask-admin?); add "add_admin" function to manage.py.
 - Add modules as skills
@@ -17,7 +17,7 @@
 
 # Not pressing - eventually
 - Change hex to int
-- Change all mentions of `permissions` to `xp` for consistency
+- Change all mentions of `permissions` to `xp` for consistency (except for module.permissions, which has a distinct meaning from module.xp)
 - Quiz generation automatically/Flask form from file (csv/tsv)
 - Move quiz question validation out of views.py
 - Fix refresh/reboot command issue
