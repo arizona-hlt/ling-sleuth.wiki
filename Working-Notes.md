@@ -3,7 +3,7 @@
 - ~~Documentation on what fields in csv need to match up with `quizzes.py` file~~
 - ~~Figure out how to explain things better/comment code. :) Wht is the csv doing.  What NEEDS to be in CSV.~~
 - ~~Fix quiz submission for blank answer field.~~
-- Fix rank upgrade
+- ~~Fix rank upgrade~~
 - ~~XP auto applied after quiz submission - another check to determine if leveled/ranked up~~
 - past modules should be "greyed" out in the learn.html page.
 - Users tied to modules tied to completion
