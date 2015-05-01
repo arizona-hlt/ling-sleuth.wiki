@@ -20,3 +20,4 @@
 - Change all mentions of `permissions` to `xp` for consistency
 - Quiz generation automatically/Flask form from file (csv/tsv)
 - Move quiz question validation out of views.py
+- Fix refresh/reboot command issue
