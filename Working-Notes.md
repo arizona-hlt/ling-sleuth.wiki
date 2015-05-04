@@ -21,3 +21,4 @@
 - ~~Quiz generation automatically/Flask form from file (csv/tsv)~~
 - Move quiz question validation out of views.py
 - Fix refresh/reboot command issue
+- Place quiz questions/answers in separate docs (i.e. not all q's in one doc)
