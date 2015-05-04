@@ -18,6 +18,6 @@
 # Not pressing - eventually
 - Change hex to int
 - Change all mentions of `permissions` to `xp` for consistency (except for module.permissions, which has a distinct meaning from module.xp)
-- Quiz generation automatically/Flask form from file (csv/tsv)
+- ~~Quiz generation automatically/Flask form from file (csv/tsv)~~
 - Move quiz question validation out of views.py
 - Fix refresh/reboot command issue
